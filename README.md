@@ -4,7 +4,7 @@ Client pack for a small private Minecraft server: **FTB Direwolf20 1.21 (v1.25.0
 
 ## ⬇️ Download
 
-**[Grossman-Lab-DW20-1.25.0.zip](https://github.com/morph5555/mc00-dw20-pack/releases/latest/download/Grossman-Lab-DW20-1.25.0.zip)** (about 42 MB) · [all releases](https://github.com/morph5555/mc00-dw20-pack/releases)
+**[mc00-lab-dw20-1.25.0.zip](https://github.com/morph5555/mc00-dw20-pack/releases/latest/download/mc00-lab-dw20-1.25.0.zip)** (about 42 MB) · [all releases](https://github.com/morph5555/mc00-dw20-pack/releases)
 
 This is a normal CurseForge-format modpack file, not a program, so there's nothing to "run" and Windows won't warn about it. Your launcher reads it and downloads the ~320 mods directly from CurseForge.
 
@@ -19,7 +19,7 @@ This is a normal CurseForge-format modpack file, not a program, so there's nothi
 
 1. Install the **CurseForge** app from curseforge.com and pick **Minecraft**.
 2. Click **Create Custom Profile**, then the **Import** link next to it.
-3. Choose the `Grossman-Lab-DW20-1.25.0.zip` you downloaded.
+3. Choose the `mc00-lab-dw20-1.25.0.zip` you downloaded.
 4. Wait while it downloads the mods (several minutes on first install).
 5. Click **Play**. The first launch takes a while.
 
