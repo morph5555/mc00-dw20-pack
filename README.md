@@ -1,6 +1,6 @@
-# mc00 · Direwolf20 1.21 client pack
+# MC00 · Direwolf20 1.21 client pack
 
-Client pack for a small private Minecraft server: **FTB Direwolf20 1.21 (v1.25.0)** plus the four RFTools add-ons the server runs. Import it once, then join `mc00.grossmans.dev`.
+Client pack for **MC00**, a small private Minecraft server: **FTB Direwolf20 1.21 (v1.25.0)** plus the four RFTools add-ons the server runs. Import it once, then join `mc00.grossmans.dev`.
 
 ## ⬇️ Download
 
@@ -42,7 +42,7 @@ Tested and confirmed working on 2026-12-19: imported, launched and joined the se
 
 ## Joining
 
-The server is already in your **Multiplayer** list as **Grossman Lab DW20**. If it isn't, use **Add Server** with:
+The server is already in your **Multiplayer** list as **MC00**. If it isn't, use **Add Server** with:
 
 ```
 mc00.grossmans.dev
@@ -64,10 +64,10 @@ mc00.grossmans.dev
 |---|---|
 | Minecraft | 1.21.1 |
 | Mod loader | NeoForge 21.1.268 |
-| Base pack | FTB Direwolf20 1.21, v1.25.0 |
+| Base pack | FTB Direwolf20 1.21, v1.25.0 (pack release r2) |
 | Extra mods | RFTools Builder, Storage, Control, Dimensions (CurseForge 347706, 350006, 250763, 240950) |
-| Zip SHA-256 | `2f63bec8e494753fc896f2a674ea6f53b6f4a00bf2d193b29875bccba0e24df2` |
+| Zip SHA-256 | `5c8858fc58f6b51226a953908cdadcf351edbdec8b9bf7277bde59d9689da9cf` |
 
 ## Credits
 
-The Direwolf20 1.21 pack, its configs and scripts are the work of the **Feed The Beast** team. All mods belong to their authors and are downloaded from CurseForge by your launcher. This repository only exists so a few friends can join one private server; it is not affiliated with FTB, CurseForge or Mojang. If you are a rights holder and want something removed, open an issue and it will be taken down.
+The Direwolf20 1.21 pack, its configs and scripts are the work of the **Feed The Beast** team. All mods belong to their authors and are downloaded from CurseForge by your launcher. This repository only exists so a few friends can join MC00, one private server; it is not affiliated with FTB, CurseForge or Mojang. If you are a rights holder and want something removed, open an issue and it will be taken down.
