@@ -6,7 +6,7 @@ Client pack for a small private Minecraft server: **FTB Direwolf20 1.21 (v1.25.0
 
 **[mc00-lab-dw20-1.25.0.zip](https://github.com/morph5555/mc00-dw20-pack/releases/latest/download/mc00-lab-dw20-1.25.0.zip)** (about 42 MB) · [all releases](https://github.com/morph5555/mc00-dw20-pack/releases)
 
-This is a normal CurseForge-format modpack file, not a program, so there's nothing to "run" and Windows won't warn about it. Your launcher reads it and downloads the ~320 mods directly from CurseForge.
+This is a normal CurseForge-format modpack file, not a program, so there's nothing to "run" and Windows won't warn about it. Your launcher reads it and downloads the ~320 mods directly from CurseForge. **Don't unzip it**; import the .zip as-is.
 
 ## What you need
 
@@ -23,7 +23,10 @@ This is a normal CurseForge-format modpack file, not a program, so there's nothi
 4. Wait while it downloads the mods (several minutes on first install).
 5. Click **Play**. The first launch takes a while.
 
-## Option B: FTB App
+## Option B: FTB App ✅ tested
+
+Tested and confirmed working on 2026-12-19: imported, launched and joined the server.
+
 
 1. Install the **FTB App** from feed-the-beast.com.
 2. Go to **Library → Import** (or the **+** button), choose **Import from file** and pick the zip.
