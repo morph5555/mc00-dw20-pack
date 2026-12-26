@@ -2,6 +2,8 @@
 
 Everything you need to join **MC00**, a small private Minecraft server. Set it up once, and after that your game updates itself.
 
+**Already playing?** See the **[ore guide](ORES.md)** for where to dig in every dimension.
+
 ## Start here
 
 You need a **Minecraft: Java Edition** account, and the server owner has to add your Minecraft name to the whitelist first.
