@@ -25,7 +25,7 @@ You need to do this once. Pick one:
 
 **Easiest: start fresh.** Follow **Start here** again with the new download. Your buildings and items are safe, because they're on the server. To keep your key bindings and map, copy `options.txt` and the `local` folder from your old instance to the new one. Delete the old instance only after the new one works.
 
-**Or keep your current instance:**
+**Or keep your current instance** (tested with the FTB App on December 26, 2026):
 
 1. Close Minecraft.
 2. Download [automodpack-mc1.21.1-neoforge-4.0.7.jar](https://github.com/Skidamek/AutoModpack/releases/download/v4.0.7/automodpack-mc1.21.1-neoforge-4.0.7.jar).
@@ -71,7 +71,7 @@ Set the memory to 10 GB in either one.
 | Minecraft | 1.21.1 |
 | Mod loader | NeoForge 21.1.268 |
 | Base pack | FTB Direwolf20 1.21, v1.25.0 (pack release r4) |
-| Extra mods | RFTools Builder, Storage, Control and Dimensions, Powah Addon, AutoModpack |
+| Extra mods | RFTools Builder, Storage, Control and Dimensions, Powah Addon, Dank Storage, AutoModpack |
 | Zip SHA-256 | `6835356487c1799f47b7757122db58a762244a992712f4fff4c16ce659f876e8` |
 
 ## Credits
