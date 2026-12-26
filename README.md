@@ -11,7 +11,13 @@ You need a **Minecraft: Java Edition** account, and the server owner has to add 
 3. In the FTB App, go to **Library → Import**, choose the file option and pick the zip. This takes a few minutes.
 4. **Give the game enough memory.** Open the instance's **Settings**, find **RAM Allocation** and set it to **10 GB** (10240 MB). If your computer has 16 GB in total, use 8 GB. Don't skip this step, or the game may freeze when you join.
 5. Click **Play**, then **Multiplayer**, and join **MC00**.
-6. The first time, it downloads the server's mods. Click the download button, let the game close, then click **Play** and join again.
+6. If it asks you to verify the server's **fingerprint**, copy this code, paste it in and click **Verify**. You only do this once.
+
+   ```
+   41361eb01d605d131240bdbe0cff1023e040c32a9d4ba73283549b76d3a86f60
+   ```
+
+7. The first time, it downloads the server's mods. Click the download button, let the game close, then click **Play** and join again.
 
 The first join can take a few minutes. If Windows says "Not Responding", wait and don't click anything.
 
@@ -45,7 +51,7 @@ You need to do this once. Pick one:
 | The game freezes or you're dropped while joining | Check that memory is set to 10 GB (step 4), then try again and leave the mouse and keyboard alone while it loads |
 | "You are not white-listed on this server" | Send the server owner your exact Minecraft name |
 | MC00 isn't in your server list | Choose **Add Server** and enter `mc00.grossmans.dev` |
-| It asks for a fingerprint | Paste the one shown above. If it doesn't match, stop and tell the server owner |
+| The fingerprint doesn't match | Copy it again from step 6. If it still doesn't match, stop and tell the server owner |
 | "Mod rejections" or "mismatched mod list" | Close the game, click **Play** and join again. If it still fails, start fresh |
 | "Can't resolve hostname" or a timeout | The server may be restarting. Try again in a few minutes |
 | The FTB App says a mod is "blocked" | Use the link it gives you to download that one file |
