@@ -4,9 +4,11 @@ Everything you need to join **MC00**, a small private Minecraft server. Set it u
 
 **Already playing?** See the **[ore guide](ORES.md)** for where to dig in every dimension.
 
+**Questions, or want to join us?** Come to our **[Discord server](https://discord.gg/T2N9mvdGve)**. It will look empty at first. That's normal: someone has to let you in, and then the channels appear.
+
 ## Start here
 
-You need a **Minecraft: Java Edition** account, and the server owner has to add your Minecraft name to the whitelist first.
+You need a **Minecraft: Java Edition** account, and the server owner has to add your Minecraft name to the whitelist first. To ask, join our [Discord](https://discord.gg/T2N9mvdGve) and post your exact Minecraft name once you've been let in.
 
 1. **Install the FTB App** from [feed-the-beast.com](https://www.feed-the-beast.com) and sign in with your Microsoft account.
 2. **[Download the MC00 pack](https://github.com/morph5555/mc00-dw20-pack/releases/latest/download/mc00-lab-dw20-1.25.0.zip)** (about 57 MB). Don't unzip it.
