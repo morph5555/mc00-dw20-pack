@@ -4,7 +4,7 @@ Everything you need to join **MC00**, a small private Minecraft server. Set it u
 
 **Already playing?** See the **[ore guide](ORES.md)** for where to dig in every dimension.
 
-**Questions, or want to join us?** Come to our **[Discord server](https://discord.gg/T2N9mvdGve)**. It will look empty at first. That's normal: someone has to let you in, and then the channels appear.
+**Questions, or want to join us?** Come to our **[Discord server](https://discord.gg/T2N9mvdGve)**. Agree to the family rules when Discord asks, then someone will let you in. The server looks empty until then, and that's normal.
 
 ## Start here
 
